@@ -1,0 +1,54 @@
+<!DOCTYPE HTML>
+<html>
+	<head>
+		<title>
+			print tables using for loop in js
+		</title>
+		<style>
+			body{
+				text-align:center;
+			}
+			button{
+				padding:10px 20px;
+				background-color:red;
+			}
+			#output {
+				display:flex;
+				gap:10px;
+				flex-wrap:wrap;
+				font-size: 16px;
+				
+			}
+			section{
+				display:inline-block;
+				width:200px;
+				white-space:nowrap;
+			}
+		</style>
+	</head>
+	<body>
+    
+
+    
+        <button onclick="showTables()">Show Tables</button>
+        <pre id="output"></pre>
+
+        <script>
+            function showTables() {
+                for (let i = 1; i <= 10; i++) {
+                    document.getElementById('output').innerHTML += "<section>";
+
+                    for (let j = 2; j <= 10; j++) {
+                        document.getElementById('output').innerHTML +=
+                            j + " * " + i + " = " + (j * i) + "      ";
+
+                       
+                    }
+
+                    document.getElementById('output').innerHTML += "</section>";
+                }
+            }
+        </script>
+    
+</body>
+</html>

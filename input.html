@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+	<head>
+			<title>Change text color if it dosen't match</title>
+
+			<style>
+				body{
+					text-align: center;
+					margin-top: 50px;
+				}
+
+				#para{
+					font-size: 24px;
+					margin-bottom: 20px;
+					color:black;
+				}
+
+				input{
+					width: 300px;
+					padding: 10px;
+					font-size: 18px;
+				}
+
+				button{
+					padding: 10px 20px;
+					font-size: 18px;
+					margin-left: 10px;
+					background-color:green;
+					color:white;
+				}
+
+				
+			</style>
+	</head>
+
+	<body>
+
+			<p id="para"> Change Texts Color</p>
+
+			<input type="text" id="txt" placeholder="Type">
+			<button onclick="check()">Check</button>
+
+			<script>
+
+				var p = "Change Texts Color";
+
+				function check(){
+
+					var input = document.getElementById("txt").value;
+					var output = "";
+
+					for(var i = 0; i < p.length; i++){
+
+						if(i >= input.length){
+							output = output + "<span style = 'color:black'>" + p[i] + "</span>";
+						}
+						 else if(input[i] == p [i]){
+							output = output + "<span style = 'color:green'>" + p[i] + "</span>";
+						}
+						else{
+							output = output + "<span style = 'color:red'>" + p[i] + "</span>";
+						}
+
+					}
+
+					document.getElementById("para").innerHTML = output;
+				}
+
+			</script>
+
+	</body>
+</html>
+  
+						
